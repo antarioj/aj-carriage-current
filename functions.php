@@ -46,3 +46,8 @@ function aj_carriage_current_enqueue_assets() {
 	);
 }
 add_action( 'wp_enqueue_scripts', 'aj_carriage_current_enqueue_assets' );
+
+// Cutover 2026-11-27: the site is proxied through a Cloudflare Worker that
+// forwards to this vhost while the public address is ajcarriage.com. WordPress
+// would otherwise redirect every page request back to the public host and loop.
+remove_action( 'template_redirect', 'redirect_canonical' );

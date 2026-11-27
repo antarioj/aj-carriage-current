@@ -1,0 +1,9 @@
+/*
+Theme Name: AJ Carriage Current Layout
+Description: The current AJ Carriage design, with page and article content owned by WordPress.
+Version: 1.0.0
+Text Domain: aj-carriage-current
+*/
+
+/* The full captured design system lives in assets/css/design.css and is enqueued
+   from functions.php. This file only carries the WordPress theme header. */
